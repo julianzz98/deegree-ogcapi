@@ -1,5 +1,5 @@
 <template>
-  <BApp>
+  <BApp class="container">
     <div class="row">
         <div class="col-lg-12" id="content">
             <h1 v-cloak class="mt-5">{{ title }}</h1>
@@ -46,7 +46,6 @@
 </template>
 
 <script setup>
-import {BApp} from 'bootstrap-vue-next'
 import * as api from '../backendApi.js';
 import SmartLink from './SmartLink.vue'
 </script>

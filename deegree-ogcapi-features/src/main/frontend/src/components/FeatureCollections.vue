@@ -1,5 +1,5 @@
 <template>
-  <BApp>
+  <BApp class="container">
     <div class="row">
          <div class="col-lg-12" id="content">
              <h1 class="mt-5">Collections</h1>
@@ -8,7 +8,7 @@
                      <ul class="list-group">
                          <li v-for="collection in collections" :key="collection.title" class="list-group-item">
                              <h5 v-cloak>{{ collection.title }}</h5>
-                             <div v-cloak>{{ collection.description}}></div>
+                             <div v-cloak>{{ collection.description }}</div>
 
                              <div class="row mt-2">
                                  <div class="col-sm-2">Links</div>
@@ -57,7 +57,6 @@
 </template>
 
 <script setup>
-import {BApp} from 'bootstrap-vue-next'
 import SmartLink from './SmartLink.vue'
 import * as api from '../backendApi.js';
 </script>

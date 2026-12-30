@@ -36,8 +36,10 @@
                 <div class="row">
                         <div class="col-sm-2">Links</div>
                         <div class="col-md-10">
-                            <div v-for="link in links" :key="link.title">
-                                <a v-cloak v-if="link.type == 'text/html' && link.rel != 'alternate'" v-bind:href="link.href" >{{ link.title }}</a>
+                            <div v-for="link in links" :key="link.type + ':' + link.href">
+                                <a v-cloak v-if="link.type === 'application/geo+json'" :href="link.href">This document as JSON</a>
+                                <a v-cloak v-else-if="link.type === 'text/html' && link.rel !== 'self' && link.rel !== 'alternate'"
+                                    :href="link.href">{{ link.title }}</a>
                             </div>
                         </div>
                 </div>
