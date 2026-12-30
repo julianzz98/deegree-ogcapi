@@ -57,6 +57,7 @@
 </template>
 
 <script setup>
+import { BApp } from 'bootstrap-vue-next'
 import SmartLink from './SmartLink.vue'
 import * as api from '../backendApi.js';
 </script>
